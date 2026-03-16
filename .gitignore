@@ -1,0 +1,47 @@
+# Gradle & Build artifacts
+.gradle
+/build/
+/*/build/
+*.class
+
+# Android specific
+local.properties
+.externalNativeBuild
+.cxx
+*.apk
+*.aar
+*.ap_
+*.dex
+
+# IntelliJ IDEA
+.idea/
+*.iml
+*.iws
+*.ipr
+out/
+
+# iOS & Xcode
+iosApp/build/
+iosApp/*.xcodeproj/project.xcworkspace/
+iosApp/*.xcodeproj/xcuserdata/
+iosApp/*.xcworkspace/
+DerivedData/
+*.swp
+*.lock
+*.DS_Store
+*.mode1v3
+*.mode2v3
+*.perspectivev3
+xcuserdata/
+
+# Kotlin Multiplatform
+.kotlin/
+shared/build/
+**/shared/build/
+
+# Miscellaneous
+captures/
+.navigation/
+.history/
+.DS_Store
+*.log
